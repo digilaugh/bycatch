@@ -1,7 +1,7 @@
 # bycatch
 
 [![tests](https://github.com/digilaugh/bycatch/actions/workflows/tests.yml/badge.svg)](https://github.com/digilaugh/bycatch/actions/workflows/tests.yml)
-[![python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)](#requirements)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -57,7 +57,7 @@ addresses on one laptop. On a real network the addresses are the interesting par
 
 ## Quickstart
 
-Requires Python 3.8 or newer. Nothing else.
+Requires Python 3.10 or newer. Nothing else.
 
 ```bash
 git clone https://github.com/digilaugh/bycatch.git
@@ -190,7 +190,7 @@ than it is gets people hurt.
 
 ## Requirements
 
-Python 3.8 or newer. Standard library only: `socket`, `threading`, `json`,
+Python 3.10 or newer. Standard library only: `socket`, `threading`, `json`,
 `argparse`, `urllib.parse`. No pip install, no Docker, no external service, no API
 key, no database.
 
@@ -255,7 +255,7 @@ python3 -m unittest discover -s tests -v
 login capture, an oversized body being refused, Telnet and FTP credential capture,
 log file permissions (`0600`), report aggregation, broken log lines being skipped,
 the privileged-port refusal, and the default bind address being loopback. They run
-on every push in GitHub Actions, on Python 3.8 through 3.13.
+on every push in GitHub Actions, on Python 3.10 through 3.13.
 
 ## Files
 
